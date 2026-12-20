@@ -1,0 +1,6 @@
+{
+  "name": "T-NotF",
+  "description": "Samsung One UI-inspired Edge Lighting notification studio with per-app colors, live preview, and a safe Android Screen Wake Engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

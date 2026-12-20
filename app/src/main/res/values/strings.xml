@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">T-NotF</string>
+    <string name="notification_listener_label">T-NotF Edge Lighting</string>
+    <string name="notification_channel_edge_alerts_name">Edge Lighting Alerts</string>
+    <string name="notification_channel_edge_alerts_desc">High-priority alerts that trigger edge lighting and supported screen wake.</string>
+    <string name="notification_channel_fallback_name">Edge Alert Notifications</string>
+    <string name="notification_channel_fallback_desc">Fallback notifications when full-screen wake is unavailable or restricted.</string>
+    <string name="notification_channel_service_name">Edge Lighting Engine Status</string>
+    <string name="notification_channel_service_desc">Low-priority persistent indicator while T-NotF background monitoring is active.</string>
+    <string name="action_dismiss_edge_lighting">Dismiss</string>
+    <string name="action_stop_engine">Pause</string>
+    <string name="action_open_studio">Open Studio</string>
+</resources>
